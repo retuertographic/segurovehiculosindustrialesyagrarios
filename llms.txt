@@ -1,0 +1,25 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign base = site.url | append: site.baseurl -%}
+{%- assign arts = site.actualidad | where_exp: "d", "d.date <= site.time" | sort: "date" | reverse -%}
+# Seguro de vehículos industriales y agrarios · Retuerto y Asociados, Correduría de Seguros
+
+> Web especializada en el seguro de vehículos industriales y agrarios de Retuerto y Asociados, correduría de seguros independiente con sede en Santa Cruz de Tenerife (Canarias, España), en activo desde 1992. Como corredores representamos al asegurado, no a la aseguradora: comparamos varias compañías y preparamos el seguro de camiones, cabezas tractoras, semirremolques, furgonetas de reparto, flotas, maquinaria industrial (grúas, carretillas elevadoras, maquinaria autopropulsada) y vehículos y maquinaria agrícola (tractores, remolques, cosechadoras) de transportistas, empresas, agricultores, ganaderos y cooperativas, con especial atención a Tenerife y Canarias.
+
+- Web principal de la correduría, con todos sus seguros: {{ site.matriz }}/
+- Inscrita en el Registro Administrativo Especial de Mediadores de Seguros de la DGSFP con la clave J-2690.
+- Dirección: C/ Calderón de la Barca, Nº 2 of. 3, 38005 Santa Cruz de Tenerife.
+- Teléfonos: 922 235 203 y 922 254 798. WhatsApp: 667 420 381. Correo: info@retuertoyasociados.com.
+- La web informa de forma general sobre los seguros; las coberturas, exclusiones y precios concretos dependen de cada compañía y de cada póliza, y se confirman en un presupuesto personalizado.
+
+## Páginas
+
+- [Inicio]({{ base }}/): qué cubre el seguro de vehículos industriales y agrarios (responsabilidad civil, mercancía, daños propios, robo e incendio, asistencia, retirada de carné, paralización, flotas y maquinaria), preguntas frecuentes y solicitud de presupuesto.
+- [Blog]({{ base }}/blog/): artículos sobre el seguro de vehículos industriales y agrarios.
+
+## Artículos
+{% for p in arts %}
+- [{{ p.titulo }}]({{ base }}{{ p.url }}): {{ p.description }}
+{%- endfor %}
