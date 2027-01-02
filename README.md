@@ -66,3 +66,10 @@ misma estética, distribución y maquetación (mismo `assets/styles.css`, `site.
 - Página de gracias (`gracias.html`, sin indexar): el envío solo se cuenta al llegar desde un formulario. El CRM debe redirigir
   a `https://retuertoyasociados.com/formulario-enviado.html`, que avisa a la web donde está el formulario.
 - El pie es propio de esta web: la columna «Últimos artículos del blog» (`_includes/pie-blog.html`) se rellena sola.
+
+## Velocidad y estilos
+
+- La hoja de estilos se edita en `_includes/estilos.css`. Cada página la lleva escrita dentro (`_includes/estilos-en-linea.html`), para
+  que el navegador no espere a otro archivo antes de pintarla. `assets/styles.css` sale de ese mismo archivo.
+- Tipografías propias en `assets/fuentes/` (no se cargan de Google). Las fuentes «reserva» tienen la misma medida: evitan que el texto salte al cargar.
+- El año del pie es el de la última publicación de la web: no hay que cambiarlo a mano.

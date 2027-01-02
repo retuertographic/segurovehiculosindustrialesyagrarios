@@ -1,0 +1,16 @@
+{%- comment -%} Tipografías propias y hoja de estilos dentro de la página: el navegador no espera a otros archivos para pintarla.
+Las fuentes «reserva» son las del dispositivo ajustadas a la misma medida que Jost y Playfair Display: así el texto no se
+recoloca cuando llega la tipografía definitiva. La hoja de estilos se edita en _includes/estilos.css (aquí se le quitan comentarios y saltos). {%- endcomment -%}
+{%- assign _fu = site.baseurl | append: "/assets/fuentes/" -%}
+<link rel="preload" href="{{ _fu }}jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ _fu }}playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Jost";font-style:normal;font-weight:300 600;font-display:swap;src:url({{ _fu }}jost.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:600 700;font-display:swap;src:url({{ _fu }}playfair-display.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:400 700;font-display:swap;src:url({{ _fu }}caveat.woff2) format("woff2")}
+@font-face{font-family:"Jost reserva";src:local("Arial"),local("ArialMT"),local("Liberation Sans");size-adjust:95.62%;ascent-override:111.9%;descent-override:39.22%;line-gap-override:0%}
+@font-face{font-family:"Jost reserva";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");size-adjust:95.14%;ascent-override:112.46%;descent-override:39.41%;line-gap-override:0%}
+@font-face{font-family:"Jost reserva Android";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:101.81%;ascent-override:105.1%;descent-override:36.83%;line-gap-override:0%}
+@font-face{font-family:"Jost reserva Android";src:local("Roboto"),local("Roboto-Regular");size-adjust:96.37%;ascent-override:111.03%;descent-override:38.91%;line-gap-override:0%}
+@font-face{font-family:"Playfair reserva";font-weight:400 900;src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Liberation Serif Bold");size-adjust:107.49%;ascent-override:100.66%;descent-override:23.35%;line-gap-override:0%}
+@font-face{font-family:"Playfair reserva Android";font-weight:400 900;src:local("Noto Serif Bold"),local("NotoSerif-Bold");size-adjust:90.55%;ascent-override:119.5%;descent-override:27.72%;line-gap-override:0%}
+{% capture _css %}{% include estilos.css %}{% endcapture %}{% assign _trozos = _css | split: "/*" %}{% capture _css %}{% for t in _trozos %}{% if t contains "*/" %}{{ t | split: "*/" | last }}{% else %}{{ t }}{% endif %}{% endfor %}{% endcapture %}{{ _css | normalize_whitespace }}</style>
