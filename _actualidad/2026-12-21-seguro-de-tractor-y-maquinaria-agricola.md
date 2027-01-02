@@ -8,19 +8,19 @@ imagen_alt: "Tractor rojo trabajando un campo de cultivo"
 posicion: "50% 35%"
 titulo: "Seguro de tractor y maquinaria agrícola: lo que conviene saber"
 ---
-Muchos agricultores piensan en el tractor como en una herramienta más de la finca, igual que la azada o la mochila de sulfatar. Pero ante la ley un tractor matriculado es un **vehículo a motor**, y eso tiene consecuencias: necesita seguro para circular, aunque solo salga a la carretera para ir de una parcela a otra.
+Muchos agricultores piensan en el tractor como en una herramienta más de la finca, igual que la azada o la mochila de sulfatar. Pero ante la ley un tractor que supera de fábrica los 14 km/h es un **vehículo a motor**, y eso tiene consecuencias: necesita seguro aunque no salga de la finca.
 
 Además, buena parte de los riesgos de un tractor no se dan en la carretera, sino trabajando: un vuelco en una pendiente, un incendio en plena siega o un apero que golpea el muro del vecino. Repasamos qué cubre cada seguro y qué revisar para que no haya sorpresas.
 
 ## El seguro obligatorio también es para el tractor
 
-Todo vehículo a motor necesita el **seguro obligatorio de responsabilidad civil** para circular, y eso incluye tractores, motocultores matriculados y maquinaria agrícola autopropulsada como cosechadoras o pulverizadores. Cubre los daños que causes **a terceros** en un hecho de la circulación, dentro de los límites legales.
+Todo vehículo a motor necesita el **seguro obligatorio de responsabilidad civil**, esté matriculado o no y aunque solo se mueva por la finca. Eso incluye los tractores, las cosechadoras y los pulverizadores autopropulsados que pasan de 14 km/h de fábrica. Un motocultor más lento puede quedar fuera. Cubre los daños que causes **a terceros** en un hecho de la circulación, dentro de los límites legales.
 
 Igual que en un coche, el obligatorio **no paga los daños de tu propio tractor** ni tus lesiones como conductor. Para eso están las coberturas voluntarias.
 
 ## En la carretera y en la finca no es lo mismo
 
-Esta es la pregunta clave. El seguro de circulación está pensado para el tractor **como vehículo**: cuando se desplaza por una carretera, un camino o una pista. Pero cuando el tractor está **trabajando como herramienta** (arando, desbrozando, accionando un apero por la toma de fuerza) algunos daños pueden quedar fuera de ese seguro.
+Esta es la pregunta clave. El seguro de circulación está pensado para el tractor **como vehículo**: cuando se desplaza por una carretera, un camino, una pista o la propia finca. Pero cuando el tractor está **trabajando como herramienta** (arando, desbrozando, accionando un apero por la toma de fuerza) algunos daños pueden quedar fuera de ese seguro.
 
 Por ejemplo:
 
@@ -67,7 +67,7 @@ Trabajar el campo en Tenerife y en el resto de las islas tiene sus propias condi
 
 ## Errores frecuentes
 
-- Tener el tractor **sin seguro porque casi no sale de la finca**. En cuanto pisa un camino público, necesita el obligatorio.
+- Tener el tractor **sin seguro porque casi no sale de la finca**. La ley también lo exige dentro de la finca, salvo que esté dado de baja en Tráfico y no se use.
 - Pensar que la póliza del tractor cubre **todo lo que hace trabajando**.
 - No declarar los **aperos** y descubrir después que no estaban asegurados.
 - Dejar que conduzca alguien **no autorizado** por la póliza.

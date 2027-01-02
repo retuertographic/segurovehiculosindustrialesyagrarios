@@ -14,7 +14,7 @@ Es un buen momento para resolver una duda muy habitual entre agricultores y gana
 
 ## Tractor y remolque: dos piezas distintas
 
-El tractor, como vehículo a motor, necesita el **seguro obligatorio de responsabilidad civil** para circular por vías públicas. Eso está claro. Con el remolque o el apero remolcado la situación varía según varios factores:
+El tractor, como vehículo a motor, necesita el **seguro obligatorio de responsabilidad civil**, también dentro de la finca. El remolque también lo necesita, enganchado o no, si su masa máxima autorizada pasa de 750 kilos. Cómo se asegura cada remolque o apero depende de varios factores:
 
 - **El tipo de remolque o apero**: no es lo mismo un remolque de carga que una cuba, una abonadora o un apero suspendido.
 - **Si está matriculado o no**: algunos remolques agrícolas tienen matrícula propia y otros no, según sus características.
@@ -64,7 +64,7 @@ Repasa el conjunto en {% include enlace.html a="seguro-de-tractor-y-maquinaria-a
 
 ## Y mientras trabaja en la finca
 
-Cuando el remolque o el apero están trabajando y no circulando (descargando en una nave, abonando una parcela, moviéndose dentro de la explotación), los daños que causen pueden quedar fuera del seguro de circulación. Ahí entra la **responsabilidad civil de la explotación** agraria. Lo explicamos en {% include enlace.html a="maquinaria-trabajando-fuera-de-vias-publicas" t="maquinaria trabajando fuera de vías públicas" %}.
+Cuando el remolque o el apero están trabajando (abonando una parcela, por ejemplo), los daños que causen pueden quedar fuera del seguro de circulación. Ahí entra la **responsabilidad civil de la explotación** agraria. Si solo se están desplazando, aunque sea dentro de la explotación, pueden corresponder al seguro obligatorio. Lo explicamos en {% include enlace.html a="maquinaria-trabajando-fuera-de-vias-publicas" t="maquinaria trabajando fuera de vías públicas" %}.
 
 ## Checklist antes de la próxima campaña
 

@@ -78,7 +78,7 @@ Si el vehículo no puede circular, llama a la **asistencia en carretera** de tu 
 
 ## Y si el accidente es con un tractor o maquinaria
 
-Los tractores y la maquinaria autopropulsada que circulan por vías públicas también tienen que llevar el seguro obligatorio, y los pasos son los mismos. Pero si el daño se produce **mientras la máquina trabaja** en una finca, una obra o un almacén privado, puede que no entre el seguro de circulación sino otro tipo de póliza. Lo vemos en {% include enlace.html a="maquinaria-trabajando-fuera-de-vias-publicas" t="maquinaria trabajando fuera de vías públicas" %}.
+Los tractores y la maquinaria autopropulsada que son vehículos a motor también tienen que llevar el seguro obligatorio, aunque no salgan de la finca o de la obra, y los pasos son los mismos. Pero si el daño se produce **mientras la máquina trabaja** en una finca, una obra o un almacén privado, puede que no entre el seguro de circulación sino otro tipo de póliza. Lo vemos en {% include enlace.html a="maquinaria-trabajando-fuera-de-vias-publicas" t="maquinaria trabajando fuera de vías públicas" %}.
 
 ## Cómo te ayudamos
 

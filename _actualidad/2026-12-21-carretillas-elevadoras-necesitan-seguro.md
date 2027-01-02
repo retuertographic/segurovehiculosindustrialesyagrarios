@@ -1,6 +1,6 @@
 ---
 title: "¿Necesitan seguro las carretillas elevadoras? | Retuerto y Asociados"
-description: "Carretillas que circulan y carretillas que solo trabajan en el almacén: qué seguro necesita cada una, quién asegura las de alquiler y qué revisar."
+description: "Cuándo una carretilla necesita el seguro obligatorio, aunque no salga del almacén, quién asegura las de alquiler y qué revisar."
 date: 2026-12-21 01:00:00
 permalink: /blog/carretillas-elevadoras-necesitan-seguro/
 imagen: "vin-carretilla"
@@ -10,13 +10,15 @@ titulo: "¿Necesitan seguro las carretillas elevadoras?"
 ---
 En muchos almacenes, naves y cooperativas la carretilla elevadora es la máquina que más horas trabaja. Mueve palés, carga camiones, coloca mercancía en estanterías altas. Y precisamente porque está siempre en marcha, también es una fuente habitual de golpes, caídas de carga y pequeños y grandes accidentes.
 
-La pregunta de si una carretilla necesita seguro no tiene una respuesta única: depende de **dónde trabaja** y de **qué riesgos** quieres cubrir. Te lo explicamos.
+La pregunta de si una carretilla necesita seguro no tiene una respuesta única: depende de **qué máquina es**, de para qué la usas y de **qué riesgos** quieres cubrir. Te lo explicamos.
 
 ## La carretilla que no sale del almacén
 
-Si la carretilla trabaja **solo dentro de un recinto privado** (la nave, el almacén, el patio de la empresa) y no circula por vías públicas, normalmente no se trata como un vehículo que circula. En ese caso, los daños que cause se suelen cubrir a través de la **responsabilidad civil general o de explotación de la empresa**, no de un seguro de automóviles.
+Que la carretilla trabaje **solo dentro de un recinto privado** (la nave, el almacén, el patio de la empresa) ya no la libra del seguro obligatorio. Desde julio de 2025, la ley mira la máquina y su uso, no el suelo que pisa. Si de fábrica supera los 25 km/h, o pesa más de 25 kilos y pasa de 14 km/h, es un vehículo a motor y necesita su **seguro obligatorio**. Mira la velocidad en la ficha técnica.
 
-Por eso lo primero es comprobar que tu póliza de responsabilidad civil:
+Si va más despacio, los daños que cause se suelen cubrir a través de la **responsabilidad civil general o de explotación de la empresa**.
+
+En los dos casos, comprueba que tu póliza de responsabilidad civil:
 
 - **No excluye la maquinaria autopropulsada** o los vehículos de manutención.
 - Cubre los daños a **terceros que estén en tus instalaciones**: transportistas que vienen a cargar, clientes, técnicos de mantenimiento.
@@ -24,7 +26,7 @@ Por eso lo primero es comprobar que tu póliza de responsabilidad civil:
 
 ## La carretilla que sí circula
 
-Si la carretilla sale a la calle, aunque sea para cruzar de una nave a otra, para ir al muelle o para descargar un camión aparcado en la vía, la situación cambia. Cuando un vehículo a motor circula por vías públicas, necesita el **seguro obligatorio de responsabilidad civil**, y puede necesitar además matrícula y otros requisitos según el tipo de máquina.
+Si la carretilla sale a la calle, aunque sea para cruzar de una nave a otra, para ir al muelle o para descargar un camión aparcado en la vía, la situación cambia. Además del **seguro obligatorio**, si es un vehículo a motor, puede necesitar matrícula y cumplir otros requisitos según el tipo de máquina.
 
 No es raro que una carretilla haga ambas cosas: trabaje casi siempre dentro y salga de vez en cuando. Si es tu caso, coméntalo con tu corredor para que las dos situaciones queden cubiertas. Te lo explicamos con más ejemplos en {% include enlace.html a="maquinaria-trabajando-fuera-de-vias-publicas" t="maquinaria trabajando fuera de vías públicas" %}.
 
@@ -65,7 +67,7 @@ Además de proteger a las personas, eso tiene un efecto directo en el seguro: un
 ## Qué revisar en tus pólizas
 
 - ¿La responsabilidad civil cubre las carretillas trabajando en tus instalaciones?
-- ¿Alguna carretilla circula por la vía pública y tiene su seguro obligatorio?
+- ¿Alguna carretilla pasa de 14 km/h y tiene su seguro obligatorio, aunque no salga de la nave?
 - ¿Están cubiertos los bienes de terceros que manejas o tienes en depósito?
 - ¿Quién asegura las carretillas de alquiler?
 - ¿Está cubierto el incendio de las baterías?

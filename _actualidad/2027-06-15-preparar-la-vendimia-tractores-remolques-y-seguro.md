@@ -22,7 +22,7 @@ Antes de que empiece el trabajo:
 - **Revisa la estructura de protección** del tractor y el cinturón, si lo tiene: en terrenos con pendiente, el vuelco es uno de los riesgos más graves.
 - **Limpia la máquina** de restos de la campaña anterior.
 
-Recuerda que el tractor y la maquinaria autopropulsada matriculada necesitan el **seguro obligatorio** para circular, y que el remolque también tiene que estar bien asegurado. Lo explicamos en {% include enlace.html a="seguro-de-remolque-agricola" t="seguro de remolque agrícola" %}.
+Recuerda que el tractor y la maquinaria autopropulsada que pasan de 14 km/h de fábrica necesitan el **seguro obligatorio** aunque no salgan de la finca, y que el remolque también tiene que estar bien asegurado. Lo explicamos en {% include enlace.html a="seguro-de-remolque-agricola" t="seguro de remolque agrícola" %}.
 
 ## Llevar la uva a la bodega por carretera
 
@@ -67,7 +67,7 @@ Si en tu zona compartís maquinaria a través de una cooperativa, echa un vistaz
 ## Lista para antes de vendimiar
 
 1. Tractor y remolque revisados: frenos, luces, enganche, neumáticos y protección antivuelco.
-2. Seguro obligatorio y RC voluntaria al día en todos los vehículos que vayan a circular.
+2. Seguro obligatorio y RC voluntaria al día en todos los vehículos, también en los que no salen de la finca.
 3. Daños propios o incendio, si quieres cubrir la máquina.
 4. RC de explotación para los daños mientras se trabaja en la finca.
 5. Conductores autorizados y maquinaria prestada, aclarados.

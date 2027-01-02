@@ -14,9 +14,9 @@ Muchas empresas de construcción, agricultores y contratistas descubren esto el 
 
 ## Hecho de la circulación o máquina trabajando
 
-El **seguro obligatorio de automóviles** cubre los daños a terceros derivados de la **circulación** del vehículo. Si la máquina está matriculada y se desplaza, ese seguro es obligatorio y responde dentro de sus límites.
+El **seguro obligatorio de automóviles** cubre los daños a terceros derivados de la **circulación** del vehículo. Desde julio de 2025 no depende de la matrícula ni de la carretera: si la máquina supera de fábrica los 25 km/h, o pesa más de 25 kilos y pasa de 14 km/h, tiene que llevarlo. Ese seguro responde cuando la máquina se usa como **medio de transporte**, también dentro de una obra, una nave o una finca.
 
-Pero cuando la máquina está **realizando su función** (una grúa elevando una carga, una pala excavando, una carretilla moviendo palés en un almacén privado), los daños que cause pueden **no considerarse un hecho de la circulación**. En ese caso, el seguro del vehículo puede no cubrirlos y hace falta otra póliza.
+Pero cuando la máquina está **realizando su función** (una grúa elevando una carga, una pala excavando), los daños que cause pueden **no considerarse un hecho de la circulación**. En ese caso, el seguro del vehículo puede no cubrirlos y hace falta otra póliza.
 
 Dónde está exactamente la frontera depende de cada caso y de cómo esté redactada la póliza, así que lo prudente es no dejarlo a la interpretación y tener **las dos situaciones cubiertas**.
 
@@ -28,7 +28,7 @@ Dónde está exactamente la frontera depende de cada caso y de cómo esté redac
 - **Miniexcavadora** trabajando en un solar que daña la medianera de la casa de al lado.
 - **Tractor con apero** que, trabajando en una parcela, provoca daños a terceros. Lo vemos en {% include enlace.html a="seguro-de-tractor-y-maquinaria-agricola" t="el seguro de tractor y maquinaria agrícola" %}.
 
-En todos estos casos la máquina no estaba «circulando», sino trabajando.
+En estos casos la máquina estaba trabajando. Si el golpe llega mientras se desplaza, aunque sea dentro de la obra o de la finca, puede corresponder al seguro obligatorio.
 
 ## Responsabilidad civil de explotación o general
 
